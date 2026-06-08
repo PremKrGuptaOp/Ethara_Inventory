@@ -202,3 +202,4 @@ inventory-system/
 ## License
 
 MIT
+# Ethara_Inventory
